@@ -70,7 +70,7 @@
 <section id="about">
 <h2><span aria-hidden="true">👋</span> 关于我</h2>
 <p>欢迎来到我的主页！我是<strong>新加坡国立大学</strong>的二年级研究生，目前在<a href="https://www.nextcenter.org/"><strong>新加坡国立大学–清华大学 NExT++ 下一代搜索技术联合中心</strong></a>开展科研，有幸得到<a href="https://muzishen.github.io/">沈飞老师</a>（Research Fellow）和<a href="https://www.chuatatseng.com/">蔡达成教授</a>（新加坡国家科学院院士）的指导。此前，我在山东大学信息检索实验室与山东省数字媒体技术重点实验室跟随<a href="https://gail.sdu.edu.cn/~zhuminchen/~zhuminchen_en.htm">陈竹敏教授</a>开展研究。我曾在蚂蚁技术研究院和微软亚洲研究院实习，并与北京大学的研究者、慕尼黑工业大学（TUM）的 <a href="https://www.professoren.tum.de/en/schuller-bjoern">Björn Schuller 教授</a>（IEEE Fellow）开展合作。</p>
-<p>我的研究聚焦<strong>多模态大语言模型（MLLMs）、多模态智能与智能体强化学习（Agentic RL）</strong>。我从图文检索入手，研究模型如何保留图文匹配所需的细粒度语义，并逐步关注智能体如何获取可靠证据、复用已有经验，以及在长程任务中高效推理。在 AAAI、NeurIPS、EMNLP、ACM MM、ACM CIKM、IEEE TMM 和 IEEE BIBM 等国际顶级会议和期刊录用论文 <strong>17 篇</strong>，其中第一作者或通讯作者 <strong>10 篇</strong>。曾获 <strong>NeurIPS 2026 Scholar Financial Award(学者奖学金)</strong>。</p>
+<p>我的研究聚焦<strong>多模态大语言模型（MLLMs）、多模态智能与智能体强化学习（Agentic RL）</strong>。我从图文检索入手，研究模型如何保留图文匹配所需的细粒度语义，并逐步关注智能体如何获取可靠证据、复用已有经验，以及在长程任务中高效推理。在 AAAI、NeurIPS、EMNLP、ACM MM、ACM CIKM、IEEE TMM 和 IEEE BIBM 等国际顶级会议和期刊录用论文 <strong>18 篇</strong>，其中第一作者或通讯作者 <strong>11 篇</strong>。曾获 <strong>NeurIPS 2026 Scholar Financial Award(学者奖学金)</strong>。</p>
 <p>我相信，让 AI 理解真实的视觉世界，是构建能力更强、应用更广泛的智能体的重要基础。过去和当前的研究主要围绕三个相互关联的方向展开。</p>
 <ol class="research" id="research">
   <li><strong>多模态学习与视觉理解。</strong> 我关注视觉表征和生成图像能否保留下游任务所需的信息。在 <a href="#paper-lance">LANCE</a> 和 <a href="#paper-ledger">LEDGER</a> 中，我们通过语义反馈将图像生成与检索、识别联系起来。我也研究 VLM 对象幻觉背后的模型回路，以及模态缺失条件下的表征学习。</li>
@@ -104,13 +104,13 @@
 <nav class="paper-nav" aria-label="研究方向"><a href="#vision">多模态学习</a><a href="#agent">智能体记忆与强化学习</a><a href="#reasoning">高效大语言模型</a></nav>
 <div class="pub-group" id="vision"><h3 class="group-heading">多模态学习与视觉理解</h3>
 <article class="paper" id="paper-closs">
-  <a class="paper-figure zoom" href="assets/figures/closs.webp" data-caption="CLoSS：共享语义基元、跨模态平衡估计与受约束的语义补充闭环。" data-source="assets/papers/closs-aaai2027-camera-ready.pdf#page=1" aria-label="放大 closs 方法框架图">
-    <img src="assets/figures/closs.webp" width="2448" height="964" loading="lazy" alt="CLoSS：共享语义基元、跨模态平衡估计与受约束的语义补充闭环。">
+  <a class="paper-figure zoom" href="assets/figures/closs-camera-ready-20261203.webp" data-caption="CLoSS 图 3：共享语义原子、覆盖平衡估计、预算约束下的语义补充与单项推理。" data-source="assets/papers/closs-aaai2027-camera-ready.pdf#page=1" aria-label="放大 closs 方法框架图">
+    <img src="assets/figures/closs-camera-ready-20261203.webp" width="3024" height="1188" loading="lazy" alt="CLoSS 图 3：共享语义原子、覆盖平衡估计、预算约束下的语义补充与单项推理。">
   </a>
   <div class="paper-content">
     <h4 class="paper-title"><a href="assets/papers/closs-aaai2027-camera-ready.pdf#page=1">Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching</a></h4>
     <p class="venue"><strong>AAAI 2027 · 已录用</strong><span class="role">CCF A / CORE A*</span><span class="role">第一作者</span></p>
-    <p class="description">CLoSS 用共享语义原子衡量图像与文本的覆盖差异，在明确的预算与接受条件下，从仅含训练数据的证据库补充缺失信息。推理时，图像或文本独立于检索候选进行编码，保留可缓存的表示与单次内积评分。</p>
+    <p class="description">CLoSS 用共享语义原子识别图文覆盖差异，再从仅含训练数据的证据库补充缺失信息。控制器在预算约束下，仅接受让差异势函数充分下降的更新，并保留已达到平衡的原始表示。推理时独立编码每张图像或每条文本，不读取检索候选，保留可缓存的表示与单次内积评分。</p>
     <div class="paper-links"><a href="assets/papers/closs-aaai2027-camera-ready.pdf#page=1">PDF</a></div>
   </div>
 </article>
