@@ -1,5 +1,6 @@
 const viewer = document.getElementById('figure-view');
 const fullFigure = document.getElementById('full-figure');
+const figureImage = document.getElementById('figure-image');
 const caption = document.getElementById('figure-caption');
 const source = document.getElementById('figure-source');
 const chinese = document.documentElement.lang === 'zh-CN';
@@ -22,6 +23,13 @@ if (typeof viewer.showModal === 'function') {
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      // Keep a selected photo separate from the other photo in its source collage.
+      const cropped = link.classList.contains('photo-crop');
+      figureImage.classList.toggle('photo-crop', cropped);
+      for (const property of ['--crop-width', '--crop-left', '--crop-top']) {
+        if (cropped) figureImage.style.setProperty(property, link.style.getPropertyValue(property));
+        else figureImage.style.removeProperty(property);
+      }
       fullFigure.src = link.href;
       fullFigure.alt = link.dataset.caption;
       caption.textContent = link.dataset.caption;
