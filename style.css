@@ -81,6 +81,11 @@ section{margin-bottom:38px;scroll-margin-top:10px}
 .event-reflection h3{font-size:18px}
 .event-reflection .event-meta{font-size:13px;color:#666;margin:4px 0 0}
 .event-reflection>p:not(.event-meta){font-size:14px}
+.pets-block{margin-top:24px;scroll-margin-top:80px}
+.pets-block h3{font-size:18px}
+.pet-gallery{max-width:760px}
+.pet-gallery .event-photo img{aspect-ratio:4/3;object-fit:contain;object-position:center}
+.pet-gallery .lucky-nap img{object-fit:cover;object-position:center 88%}
 .neurips-gallery .event-photo img{aspect-ratio:3/2;object-fit:contain;object-position:center}
 .lecun-gallery{width:50%;gap:16px;margin:16px 0 18px}
 .lecun-gallery .event-photo img{aspect-ratio:3/2;object-position:center 42%}
