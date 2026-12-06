@@ -81,6 +81,7 @@ section{margin-bottom:38px;scroll-margin-top:10px}
 .event-reflection h3{font-size:18px}
 .event-reflection .event-meta{font-size:13px;color:#666;margin:4px 0 0}
 .event-reflection>p:not(.event-meta){font-size:14px}
+.neurips-gallery .event-photo img{aspect-ratio:3/2;object-fit:contain;object-position:center}
 .lecun-gallery{width:50%;gap:16px;margin:16px 0 18px}
 .lecun-gallery .event-photo img{aspect-ratio:3/2;object-position:center 42%}
 .lecun-gallery .talk-slide img{object-fit:contain}
