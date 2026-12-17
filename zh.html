@@ -70,12 +70,12 @@
 <section id="about">
 <h2><span aria-hidden="true">👋</span> 关于我</h2>
 <p>欢迎来到我的主页！我是<strong>新加坡国立大学</strong>的二年级研究生，目前在<a href="https://www.nextcenter.org/"><strong>新加坡国立大学–清华大学 NExT++ 下一代搜索技术联合中心</strong></a>开展科研，有幸得到<a href="https://muzishen.github.io/">沈飞老师</a>（Research Fellow）和<a href="https://www.chuatatseng.com/">蔡达成教授</a>（新加坡国家科学院院士）的指导。此前，我在山东大学信息检索实验室与山东省数字媒体技术重点实验室跟随<a href="https://gail.sdu.edu.cn/~zhuminchen/~zhuminchen_en.htm">陈竹敏教授</a>开展研究。我曾在蚂蚁技术研究院和微软亚洲研究院实习，并与北京大学的研究者、慕尼黑工业大学（TUM）的 <a href="https://www.professoren.tum.de/en/schuller-bjoern">Björn Schuller 教授</a>（IEEE Fellow）开展合作。</p>
-<p>我的研究聚焦<strong>多模态大语言模型（MLLMs）、智能体记忆与强化学习，以及高效推理</strong>。我从图文检索入手，研究模型如何保留图文匹配所需的细粒度语义，并逐步关注智能体如何获取可靠证据、复用已有经验，以及在长程任务中高效推理。我在人工智能领域顶级会议和期刊（包括 AAAI、NeurIPS、EMNLP、ACM MM、ACM CIKM、IEEE TMM 和 IEEE BIBM）上共发表或获录用论文 <strong>17 篇</strong>，其中 <strong>10 篇</strong>由我担任第一作者或通讯作者。曾获 <strong>NeurIPS 2026 Scholar Financial Award（学者奖金资助）</strong>。</p>
+<p>我的研究聚焦<strong>多模态大语言模型（MLLMs）、智能体记忆与强化学习，以及高效推理</strong>。我从图文检索入手，研究模型如何保留图文匹配所需的细粒度语义，并逐步关注智能体如何获取可靠证据、复用已有经验，以及在长程任务中高效推理。我在人工智能领域顶级会议和期刊（包括 ICLR、AAAI、NeurIPS、EMNLP、ACM MM、ACM CIKM、IEEE TMM 和 IEEE BIBM）上共发表或获录用论文 <strong>19 篇</strong>，其中 <strong>12 篇</strong>由我担任第一作者（含共同第一作者）或通讯作者。曾获 <strong>NeurIPS 2026 Scholar Financial Award（学者奖金资助）</strong>。</p>
 <p>我相信，让 AI 理解真实的视觉世界，是构建能力更强、应用更广泛的智能体的重要基础。过去和当前的研究主要围绕三个相互关联的方向展开。</p>
 <ol class="research" id="research">
   <li><strong>多模态学习与视觉理解。</strong> 我关注视觉表征和生成图像能否保留下游任务所需的信息。在 <a href="#paper-lance">LANCE</a> 和 <a href="#paper-ledger">LEDGER</a> 中，我们通过语义反馈将图像生成与检索、识别联系起来。我也研究 VLM 对象幻觉背后的模型回路，以及模态缺失条件下的表征学习。</li>
-  <li><strong>智能体记忆与强化学习。</strong> 我研究如何将过去的交互转化为可靠、可复用的经验。<a href="#paper-memguard">MemGuard</a> 让验证反馈贯穿记忆的存储与检索，<a href="#paper-memmark">MemMark</a> 则在记忆演化过程中追踪其归属。通过世界模型和 VLA 后训练方面的合作，我进一步探索如何利用想象轨迹学习策略。</li>
-  <li><strong>高效推理与模型适配。</strong> 我关注如何让增加的计算真正推进任务。相关研究包括 <a href="#paper-par">PAR</a> 中与任务进度对齐的循环推理，以及通过低秩适配和机器遗忘实现有选择的模型更新。</li>
+  <li><strong>智能体记忆与强化学习。</strong> 我研究智能体如何复用过去的经验。<a href="#paper-dynacast">DynaCAST</a> 通过改变任务目标、环境和路线，学习哪些信息值得长期保留。<a href="#paper-memguard">MemGuard</a> 让验证反馈贯穿记忆的存储与检索，<a href="#paper-memmark">MemMark</a> 则在记忆演化过程中追踪其归属。通过世界模型和 VLA 后训练方面的合作，我进一步探索如何利用想象轨迹学习策略。</li>
+  <li><strong>高效推理与模型适配。</strong> 我关注如何让增加的计算真正推进任务。<a href="#paper-ravec">RAVEC</a> 学习从哪一步重新推理以及何时停止，<a href="#paper-par">PAR</a> 则让循环推理与任务进度对齐。我也研究如何通过低秩适配和机器遗忘有选择地更新模型。</li>
 </ol>
 <p><strong>长期目标。</strong> 我希望构建能够从经验中持续学习、解决复杂开放任务的多模态智能体，进一步探索理解与生成的统一建模、Agentic RL 和可扩展推理，也期待将这些研究延伸到具身交互、医疗和科学发现。目前，我尤其对 <strong>AI for Science（AI4S）和世界模型</strong>感兴趣。</p>
 <p class="invitation">欢迎交流研究想法，也期待探索新的合作。<a href="mailto:guangyuand@acm.org">随时联系我！</a> <span aria-hidden="true">☕</span></p>
@@ -83,6 +83,7 @@
 <section id="news">
 <h2><span aria-hidden="true">🔥</span> 最新动态</h2>
 <ul class="news">
+  <li><time datetime="2026-12">2026 年 12 月</time><span>🎉 <a href="#paper-dynacast">DynaCAST</a> 和 <a href="#paper-ravec">Where to Recompute</a> 获 <strong>ICLR 2027</strong> 录用！两篇论文分别研究长程智能体记忆与大语言模型的高效推理，我在两篇中均担任<strong>共同第一作者兼通讯作者</strong>。</span></li>
   <li><time datetime="2026-12-12">2026 年 12 月</time><span>🎆 <strong>NeurIPS 2026</strong> 期间，我有幸向 GenBio AI 联合创始人<a href="https://dasongle.github.io/">宋乐教授</a>请教了他在 <a href="#neurips-ai4s">AI4DD 研讨会</a>上分享的虚拟细胞世界模型设计思路。我还和<a href="#archer-yang">杨羿教授</a>一起吃了晚饭，畅聊 AI4S。12 月 12 日，<a href="#darling-harbour">达令港的烟花</a>为我的悉尼之行画上了句号。</span></li>
   <li><time datetime="2026-12-10">2026 年 12 月</time><span>☕ <strong>NeurIPS 2026 悉尼见闻</strong>：与海报作者讨论 <strong>AI4S 和世界模型</strong>，听了<a href="#bengio-scientist-ai">图灵奖得主 Yoshua Bengio 的报告</a>，在会场见到了 <a href="#geoffrey-hinton"><strong>Geoffrey Hinton</strong></a>。我还参加了 <a href="#optiver-dinner-cruise">Optiver 游船晚宴</a>、TikTok 晚宴、字节 Seed 晚宴、阿里星晚宴、蚂蚁晚宴、腾讯青云晚宴和红杉中国晚宴等交流活动。<a href="#neurips-sydney">现场照片与记录 ↗</a></span></li>
   <li><time datetime="2026-12">2026 年 12 月</time><span>一作论文 <a href="#paper-iotj">Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks</a> 获 <strong>IEEE Internet of Things Journal（IoTJ）</strong> 录用。</span></li>
@@ -188,6 +189,17 @@
   </div>
 </article></div>
 <div class="pub-group" id="agent"><h3 class="group-heading">智能体记忆与强化学习</h3>
+<article class="paper" id="paper-dynacast">
+  <a class="paper-figure zoom" href="assets/figures/dynacast.webp" data-caption="DynaCAST 在训练时模拟目标、环境和路线的变化，分别更新目标、环境状态与计划。部署时只保留递归状态和策略。" data-source="assets/papers/dynacast-iclr2027-anonymous.pdf#page=2" aria-label="放大 DynaCAST 方法框架图">
+    <img src="assets/figures/dynacast.webp" width="2160" height="1020" loading="lazy" alt="DynaCAST 在训练时模拟目标、环境和路线的变化，分别更新目标、环境状态与计划。部署时只保留递归状态和策略。">
+  </a>
+  <div class="paper-content">
+    <h4 class="paper-title"><a href="assets/papers/dynacast-iclr2027-anonymous.pdf#page=1">DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents</a></h4>
+    <p class="venue"><strong>ICLR 2027</strong><span class="role">共同第一作者 · 通讯作者</span></p>
+    <p class="description">智能体需要记住哪些经历，才能在目标、环境或路线改变后做出决策？DynaCAST 通过模拟这些变化，学习为目标、环境状态和计划分别保留关键信息。我们在 8 项基准上评测了 4 个系列的模型。与同等条件下的蒙特卡洛估计相比，贝尔曼递推使任务宏平均得分提高了 1.6–3.1 分。</p>
+    <div class="paper-links"><a href="assets/papers/dynacast-iclr2027-anonymous.pdf#page=1">PDF（匿名稿）</a><a href="https://openreview.net/forum?id=eGVhPvE3yq">OpenReview</a></div>
+  </div>
+</article>
 <article class="paper" id="paper-memsif">
   <a class="paper-figure zoom" href="assets/figures/memsif.webp" data-caption="MemSIF：结构化交互历史、双轨事实记忆与查询驱动的证据回溯。" data-source="assets/papers/memsif-aaai2027-anonymous.pdf#page=1" aria-label="放大 memsif 方法框架图">
     <img src="assets/figures/memsif.webp" width="2024" height="952" loading="lazy" alt="MemSIF：结构化交互历史、双轨事实记忆与查询驱动的证据回溯。">
@@ -233,6 +245,17 @@
   </div>
 </article></div>
 <div class="pub-group" id="reasoning"><h3 class="group-heading">高效推理与模型适配</h3>
+<article class="paper" id="paper-ravec">
+  <a class="paper-figure zoom" href="assets/figures/ravec.webp" data-caption="RAVEC 评估不同推理起点与计算预算的组合，决定重新生成后续步骤，或直接返回当前答案。" data-source="assets/papers/ravec-iclr2027-anonymous.pdf#page=3" aria-label="放大 RAVEC 方法框架图">
+    <img src="assets/figures/ravec.webp" width="2262" height="1314" loading="lazy" alt="RAVEC 评估不同推理起点与计算预算的组合，决定重新生成后续步骤，或直接返回当前答案。">
+  </a>
+  <div class="paper-content">
+    <h4 class="paper-title"><a href="assets/papers/ravec-iclr2027-anonymous.pdf#page=1">Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning</a></h4>
+    <p class="venue"><strong>ICLR 2027</strong><span class="role">共同第一作者 · 通讯作者</span></p>
+    <p class="description">RAVEC 估计从某一步重新推理后，最终选出的答案有多大可能由错变对或由对变错，据此决定从哪里重算、分配多少计算量以及何时停止。在准确率相同的条件下，与适配版 PB-SMC 相比，Qwen3-8B 在 MATH-500 和 LiveCodeBench 上的计算量分别减少了 20.8% 和 25.4%。</p>
+    <div class="paper-links"><a href="assets/papers/ravec-iclr2027-anonymous.pdf#page=1">PDF（匿名稿）</a><a href="https://openreview.net/forum?id=Ryn0lyyByh">OpenReview</a></div>
+  </div>
+</article>
 <article class="paper" id="paper-residual-thinking">
   <a class="paper-figure zoom" href="assets/figures/residual-thinking.webp" data-caption="Residual Thinking Injection：将 soft-token 与已选 token 的差分信号注入残差流。" data-source="https://arxiv.org/pdf/2612.14564#page=2" aria-label="放大 residual-thinking 方法框架图">
     <img src="assets/figures/residual-thinking.webp" width="1912" height="716" loading="lazy" alt="Residual Thinking Injection：将 soft-token 与已选 token 的差分信号注入残差流。">
